@@ -2,7 +2,7 @@
 {
     public int Id { get; set; }
     public int BookingId { get; set; }
-    public string BookingCode { get; set; } = "";
+    public string BookingCode { get; set; } = ""; 
     public string GuestName { get; set; } = "";
     public string RoomNo { get; set; } = "";
     public string RoomTitle { get; set; } = ""; 
